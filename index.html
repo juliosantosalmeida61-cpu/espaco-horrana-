@@ -114,7 +114,7 @@
   .about-logo{width:min(62%,240px);height:auto;margin:0 auto 1.4rem;border-radius:50%;box-shadow:0 14px 34px rgba(40,25,15,.28)}
   .logo img{width:40px;height:40px;border-radius:50%}
   .price{margin-top:1rem;padding:.55rem .9rem;border-radius:12px;background:var(--cream);color:var(--green);font-size:.88rem}
-  .price b{font-size:1.05rem;color:var(--rose-dark)}
+  .price b{font-size:1.05rem;color:var(--rose-dark);white-space:nowrap}
   .hours{list-style:none;margin-top:.2rem}
   .hours li{display:flex;justify-content:space-between;gap:1rem;padding:.15rem 0}
   .hours li:last-child{color:var(--muted)}
@@ -136,6 +136,17 @@
   .map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:380px;background:var(--sand)}
   .map iframe{width:100%;height:100%;min-height:380px;border:0}
 
+  .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:2.4rem auto 0;max-width:900px;align-items:start}
+  @media (max-width:760px){.gallery{grid-template-columns:1fr}}
+  .post{display:flex;justify-content:center}
+  .post .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:540px!important;border-radius:var(--radius)!important;box-shadow:var(--shadow)!important}
+  .post blockquote{background:var(--white);padding:40px 20px;text-align:center;border-radius:var(--radius)}
+  .center{text-align:center;margin-top:2.4rem}
+  .brides{background:linear-gradient(160deg,#efe4d8,#e2cfbd);text-align:center}
+  .brides-inner{max-width:720px}
+  .brides .lead{margin:0 auto 2rem}
+  .brides .actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  .brides .btn-outline{color:var(--green)}
   footer{background:#1c1613;color:rgba(255,255,255,.75);padding:44px 0;text-align:center;font-size:.9rem}
   footer .logo{justify-content:center;margin-bottom:.6rem}
 
@@ -171,6 +182,8 @@
     <ul class="menu">
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#noivas">Noivas</a></li>
       <li><a href="#depoimentos">Feedbacks</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -244,6 +257,35 @@
           <p>Unhas impecáveis, do clássico às artes mais criativas.</p>
           <ul><li>Mão (manicure)</li><li>Unha em gel</li><li>Nail design</li></ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">Galeria</div>
+        <h2 class="section-title">Nossos trabalhos</h2>
+        <p class="lead">Alguns resultados feitos no Espaço Horrana. Veja muito mais no nosso Instagram.</p>
+      </div>
+      <div class="gallery">
+        <div class="post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Deja0AwkWUs/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Deja0AwkWUs/" target="_blank" rel="noopener">Ver esta foto no Instagram</a></blockquote></div>
+        <div class="post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Cu-adgXxsly/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Cu-adgXxsly/" target="_blank" rel="noopener">Ver esta foto no Instagram</a></blockquote></div>
+        <div class="post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Df_CIv7Fe_S/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Df_CIv7Fe_S/" target="_blank" rel="noopener">Ver esta foto no Instagram</a></blockquote></div>
+        <div class="post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfDkmEHkcdC/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfDkmEHkcdC/" target="_blank" rel="noopener">Ver esta foto no Instagram</a></blockquote></div>
+      </div>
+      <div class="center"><a class="btn btn-primary" href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener">Ver mais no Instagram</a></div>
+    </div>
+  </section>
+
+  <section class="brides" id="noivas">
+    <div class="container brides-inner reveal">
+      <div class="eyebrow">Noivas</div>
+      <h2 class="section-title">O seu grande dia merece um cuidado especial</h2>
+      <p class="lead">Do loiro perfeito ao alongamento com volume, preparamos seus cabelos e unhas para o dia do casamento. Fale com a gente e monte o seu atendimento de noiva.</p>
+      <div class="actions">
+        <a class="btn btn-primary js-whatsapp-noiva" href="#" target="_blank" rel="noopener">Quero atendimento de noiva</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener">Ver noivas no Instagram</a>
       </div>
     </div>
   </section>
@@ -339,6 +381,8 @@
 
   const waUrl = `https://wa.me/${SALAO.whatsapp}?text=${encodeURIComponent(SALAO.mensagem)}`;
   document.querySelectorAll(".js-whatsapp").forEach(a => a.href = waUrl);
+  const waNoiva = `https://wa.me/${SALAO.whatsapp}?text=${encodeURIComponent("Olá! Vim pelo site e gostaria de saber sobre o atendimento de noiva no Espaço Horrana.")}`;
+  document.querySelectorAll(".js-whatsapp-noiva").forEach(a => a.href = waNoiva);
   document.getElementById("phone").textContent = SALAO.telefoneExibido;
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -361,5 +405,6 @@
     document.querySelectorAll(".reveal").forEach(el => io.observe(el));
   } else document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
 </script>
+<script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
