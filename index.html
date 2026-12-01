@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço Ohana | Salão de Beleza em Ilhéus - BA</title>
+<meta name="description" content="Espaço Ohana: salão de beleza em Ilhéus, Bahia. Cabelo, unhas, maquiagem, sobrancelhas e estética. Rua Nery, 67.">
+<meta property="og:title" content="Espaço Ohana | Salão de Beleza em Ilhéus">
+<meta property="og:description" content="Cuidado, beleza e acolhimento. Rua Nery, 67 – Ilhéus, BA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ====== Edite as cores aqui ====== */
+  :root{
+    --cream:#fbf6f0;
+    --sand:#f3e7da;
+    --rose:#c8826e;
+    --rose-dark:#a8604d;
+    --green:#2f4a3e;
+    --ink:#2b2522;
+    --muted:#6f625b;
+    --white:#fff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(60,40,30,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .container{width:min(1120px,100% - 32px);margin-inline:auto}
+  section{padding:88px 0}
+  .eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-dark);font-weight:600}
+  .section-title{font-size:clamp(2rem,4.5vw,2.9rem);margin:.4rem 0 1rem}
+  .lead{color:var(--muted);max-width:620px}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;transition:.2s;border:2px solid transparent;font-size:.95rem}
+  .btn-primary{background:var(--rose);color:var(--white)}
+  .btn-primary:hover{background:var(--rose-dark)}
+  .btn-outline{border-color:currentColor}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+
+  /* Header */
+  header{position:fixed;inset:0 0 auto;z-index:50;transition:.25s}
+  header.scrolled{background:rgba(251,246,240,.96);box-shadow:0 2px 14px rgba(0,0,0,.06);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:"Cormorant Garamond",serif;font-size:1.65rem;font-weight:600;text-decoration:none;color:var(--white);display:flex;align-items:center;gap:.5rem}
+  .logo span{font-style:italic;color:var(--sand)}
+  header.scrolled .logo{color:var(--green)}
+  header.scrolled .logo span{color:var(--rose)}
+  .menu{display:flex;gap:1.8rem;list-style:none}
+  .menu a{text-decoration:none;color:var(--white);font-size:.92rem;font-weight:500}
+  header.scrolled .menu a{color:var(--ink)}
+  .menu a:hover{color:var(--rose)}
+  .burger{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px}
+  .burger span{display:block;height:2px;width:24px;margin:5px auto;background:var(--white);transition:.25s}
+  header.scrolled .burger span{background:var(--ink)}
+
+  /* Hero */
+  .hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;color:var(--white);padding:120px 0 80px;
+    background:
+      radial-gradient(circle at 15% 20%,rgba(200,130,110,.55),transparent 45%),
+      radial-gradient(circle at 85% 80%,rgba(200,130,110,.35),transparent 40%),
+      linear-gradient(160deg,#243b31 0%,#2f4a3e 50%,#3d5a4b 100%);position:relative;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+  .hero::before{width:520px;height:520px;top:-160px;right:-160px}
+  .hero::after{width:380px;height:380px;bottom:-140px;left:-120px}
+  .hero .eyebrow{color:var(--sand)}
+  .hero h1{font-size:clamp(3rem,10vw,6.2rem);margin:.6rem 0 .4rem}
+  .hero h1 em{color:#f0c3b3}
+  .hero p{max-width:560px;margin:0 auto 2.2rem;font-size:1.08rem;opacity:.9}
+  .hero .actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  .hero .addr{margin-top:2.4rem;font-size:.9rem;opacity:.85}
+
+  /* Sobre */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about-art{aspect-ratio:4/5;border-radius:220px 220px var(--radius) var(--radius);
+    background:linear-gradient(170deg,var(--rose) 0%,#e3b3a2 55%,var(--sand) 100%);position:relative;box-shadow:var(--shadow);display:grid;place-items:center}
+  .about-art .word{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(3rem,7vw,5rem);color:var(--white);text-align:center;line-height:1}
+  .about-art .word small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;margin-top:.8rem;opacity:.9}
+  .about p+p{margin-top:1rem}
+  .values{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+  .values div{font-family:"Cormorant Garamond",serif;font-size:1.25rem;color:var(--green)}
+  .values div b{display:block;font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-dark)}
+
+  /* Serviços */
+  .services{background:var(--sand)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:2.6rem}
+  .card{background:var(--white);border-radius:var(--radius);padding:30px 26px;box-shadow:var(--shadow);transition:.25s}
+  .card:hover{transform:translateY(-4px)}
+  .icon{width:52px;height:52px;border-radius:50%;background:var(--cream);display:grid;place-items:center;margin-bottom:1.1rem;color:var(--rose-dark)}
+  .icon svg{width:26px;height:26px}
+  .card h3{font-size:1.55rem;margin-bottom:.4rem;color:var(--green)}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card ul{list-style:none;margin-top:.9rem;font-size:.9rem}
+  .card li{padding:.3rem 0;border-top:1px dashed #e8dcd0}
+
+  /* Diferenciais */
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;margin-top:2.4rem}
+  .why div{border-left:3px solid var(--rose);padding-left:18px}
+  .why h3{font-size:1.4rem;color:var(--green)}
+  .why p{color:var(--muted);font-size:.95rem}
+
+  /* Depoimentos */
+  .testimonials{background:var(--green);color:var(--white)}
+  .testimonials .eyebrow{color:#f0c3b3}
+  .testimonials .lead{color:rgba(255,255,255,.8)}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:2.4rem}
+  .quote{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:28px}
+  .quote p{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-style:italic}
+  .quote span{display:block;margin-top:1rem;font-size:.85rem;opacity:.8}
+  .stars{color:#f0c3b3;letter-spacing:3px;margin-bottom:.6rem}
+
+  /* Contato */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;margin-top:2.4rem;align-items:stretch}
+  .info{background:var(--white);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow)}
+  .info-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #f0e6dc}
+  .info-item:last-of-type{border-bottom:0}
+  .info-item svg{flex:0 0 22px;width:22px;height:22px;color:var(--rose-dark);margin-top:3px}
+  .info-item b{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .info .btn{margin-top:1.2rem;width:100%;justify-content:center}
+  .map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:380px;background:var(--sand)}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0}
+
+  footer{background:#1f3029;color:rgba(255,255,255,.75);padding:44px 0;text-align:center;font-size:.9rem}
+  footer .logo{justify-content:center;margin-bottom:.6rem}
+
+  /* WhatsApp flutuante */
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);transition:.2s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  @media (max-width:860px){
+    section{padding:68px 0}
+    .about,.contact-grid{grid-template-columns:1fr;gap:36px}
+    .about-art{max-width:360px;margin-inline:auto;width:100%}
+    .burger{display:block}
+    .menu{position:fixed;inset:72px 0 auto;flex-direction:column;gap:0;background:var(--cream);padding:8px 16px 18px;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+    .menu.open{display:flex}
+    .menu a{color:var(--ink)!important;display:block;padding:12px 0;border-bottom:1px solid #eee2d6}
+    header.menu-open{background:var(--cream)}
+    header.menu-open .logo{color:var(--green)}
+    header.menu-open .burger span{background:var(--ink)}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="nav container">
+    <a href="#inicio" class="logo">Espaço <span>Ohana</span></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="eyebrow">Salão de beleza · Ilhéus, Bahia</div>
+      <h1>Espaço <em>Ohana</em></h1>
+      <p>Ohana significa família. Aqui você é recebida com carinho, cuidado e todo o tempo que merece para se sentir linda.</p>
+      <div class="actions">
+        <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+      </div>
+      <div class="addr">📍 Rua Nery, 67 – Ilhéus, BA</div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container about">
+      <div class="about-art reveal" aria-hidden="true">
+        <div class="word">ʻohana<small>família</small></div>
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Sobre nós</div>
+        <h2 class="section-title">Beleza com cara de casa</h2>
+        <p class="lead">O Espaço Ohana nasceu da vontade de criar um lugar onde cada cliente se sinta parte da família. Um ambiente acolhedor, no coração de Ilhéus, para cuidar de você com atenção aos detalhes.</p>
+        <p class="lead">Nossa equipe trabalha com produtos de qualidade, técnicas atualizadas e, acima de tudo, escuta: entendemos o que você deseja antes de começar.</p>
+        <div class="values">
+          <div><b>Acolhimento</b>Você é da família</div>
+          <div><b>Cuidado</b>Atenção aos detalhes</div>
+          <div><b>Qualidade</b>Produtos selecionados</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">O que fazemos</div>
+        <h2 class="section-title">Nossos serviços</h2>
+        <p class="lead">Do corte ao dia de noiva, tudo para você sair renovada. Consulte valores e horários pelo WhatsApp.</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg></div>
+          <h3>Cabelo</h3>
+          <p>Cortes, cor e tratamentos para todos os tipos de fio.</p>
+          <ul><li>Corte feminino e masculino</li><li>Coloração e mechas</li><li>Escova e penteados</li><li>Hidratação e progressiva</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 3h6v5a3 3 0 0 1-6 0V3z"/><path d="M12 11v10M8 21h8"/></svg></div>
+          <h3>Unhas</h3>
+          <p>Mãos e pés impecáveis, do clássico ao alongamento.</p>
+          <ul><li>Manicure e pedicure</li><li>Esmaltação em gel</li><li>Alongamento</li><li>Spa dos pés</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+          <h3>Sobrancelhas & Cílios</h3>
+          <p>Olhar marcante e harmonizado com o seu rosto.</p>
+          <ul><li>Design de sobrancelhas</li><li>Henna</li><li>Brow lamination</li><li>Extensão e lifting de cílios</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div>
+          <h3>Maquiagem & Noivas</h3>
+          <p>Produções para eventos e para o seu grande dia.</p>
+          <ul><li>Maquiagem social</li><li>Dia de noiva</li><li>Debutantes e madrinhas</li><li>Penteados para festas</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">Por que o Ohana</div>
+        <h2 class="section-title">Um cuidado que você sente</h2>
+      </div>
+      <div class="why">
+        <div class="reveal"><h3>Ambiente acolhedor</h3><p>Um espaço confortável e tranquilo para você relaxar enquanto se cuida.</p></div>
+        <div class="reveal"><h3>Higiene rigorosa</h3><p>Materiais esterilizados e descartáveis para sua total segurança.</p></div>
+        <div class="reveal"><h3>Atendimento com hora marcada</h3><p>Agende pelo WhatsApp e seja atendida sem espera.</p></div>
+        <div class="reveal"><h3>Profissionais dedicadas</h3><p>Equipe atualizada e apaixonada pelo que faz.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">Depoimentos</div>
+        <h2 class="section-title">Quem é da família, recomenda</h2>
+        <p class="lead">Substitua estes textos por avaliações reais das suas clientes.</p>
+      </div>
+      <div class="quotes">
+        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Ambiente lindo e atendimento maravilhoso. Me senti em casa!”</p><span>— Nome da cliente</span></div>
+        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Saí apaixonada pelo resultado. Já virei cliente fiel.”</p><span>— Nome da cliente</span></div>
+        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Cuidado em cada detalhe. Recomendo de olhos fechados.”</p><span>— Nome da cliente</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">Visite-nos</div>
+        <h2 class="section-title">Venha para o Ohana</h2>
+        <p class="lead">Estamos esperando por você em Ilhéus. Agende seu horário e venha se sentir em família.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="info reveal">
+          <div class="info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <div><b>Endereço</b>Rua Nery, 67<br>Ilhéus – Bahia</div>
+          </div>
+          <div class="info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><b>Horário</b><span id="hours"></span></div>
+          </div>
+          <div class="info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <div><b>WhatsApp</b><span id="phone"></span></div>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noopener">Agendar agora</a>
+          <a class="btn btn-outline" style="color:var(--green)" href="https://www.google.com/maps/search/?api=1&query=Rua+Nery,+67,+Ilh%C3%A9us,+BA" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa: Rua Nery, 67 – Ilhéus, BA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua+Nery,+67,+Ilh%C3%A9us,+BA&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <a href="#inicio" class="logo">Espaço <span>Ohana</span></a>
+    <p>Rua Nery, 67 – Ilhéus, BA</p>
+    <p style="margin-top:.6rem;opacity:.6">© <span id="year"></span> Espaço Ohana. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="wa-float js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+  /* ====== EDITE AQUI os dados do salão ====== */
+  const SALAO = {
+    whatsapp: "5573900000000",              // DDI + DDD + número, só dígitos (ex.: 5573991234567)
+    telefoneExibido: "(73) 9 0000-0000",
+    horario: "Terça a sábado, 9h às 19h",   // ajuste conforme o funcionamento real
+    mensagem: "Olá! Vim pelo site e gostaria de agendar um horário no Espaço Ohana."
+  };
+
+  const waUrl = `https://wa.me/${SALAO.whatsapp}?text=${encodeURIComponent(SALAO.mensagem)}`;
+  document.querySelectorAll(".js-whatsapp").forEach(a => a.href = waUrl);
+  document.getElementById("hours").textContent = SALAO.horario;
+  document.getElementById("phone").textContent = SALAO.telefoneExibido;
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const header = document.querySelector("header");
+  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 40);
+  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+
+  const burger = document.querySelector(".burger"), menu = document.querySelector(".menu");
+  const setMenu = open => {
+    menu.classList.toggle("open", open); header.classList.toggle("menu-open", open);
+    burger.setAttribute("aria-expanded", open);
+  };
+  burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); }
+    }), {threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  } else document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
+</script>
+</body>
+</html>
