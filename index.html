@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Espaço Horrana | Salão de Beleza em Ilhéus - BA</title>
-<meta name="description" content="Espaço Horrana: salão de beleza em Ilhéus, Bahia. Especialista em loiro, mega hair, progressiva, botox, selagem, manicure, unha em gel e nail design. Rua Nery, 67.">
-<meta property="og:title" content="Espaço Horrana | Salão de Beleza em Ilhéus">
-<meta property="og:description" content="Cuidado, beleza e acolhimento. Rua Nery, 67 – Ilhéus, BA.">
+<title>Espaço Horrana | Estética e Beleza em Ilhéus - BA</title>
+<meta name="description" content="Espaço Horrana | Estética e Beleza em Ilhéus, Bahia. Referência em alongamento capilar e especialista em loiros. Mega hair, progressiva, botox, selagem, manicure, unha em gel e nail design. Rua Ana Nery, 67, Centro.">
+<meta property="og:title" content="Espaço Horrana | Estética e Beleza">
+<meta property="og:description" content="Referência em alongamento capilar e especialista em loiros. Rua Ana Nery, 67, Centro – Ilhéus, BA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* ====== Edite as cores aqui ====== */
   :root{
-    --cream:#fbf6f0;
-    --sand:#f3e7da;
-    --rose:#c8826e;
-    --rose-dark:#a8604d;
-    --green:#2f4a3e;
+    --cream:#faf6f1;
+    --sand:#efe4d8;
+    --rose:#b8957a;
+    --rose-dark:#8c6a52;
+    --green:#2e2420;
     --ink:#2b2522;
     --muted:#6f625b;
     --white:#fff;
@@ -36,8 +36,11 @@
   .section-title{font-size:clamp(2rem,4.5vw,2.9rem);margin:.4rem 0 1rem}
   .lead{color:var(--muted);max-width:620px}
   .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;transition:.2s;border:2px solid transparent;font-size:.95rem}
-  .btn-primary{background:var(--rose);color:var(--white)}
-  .btn-primary:hover{background:var(--rose-dark)}
+  .btn-primary{background:var(--rose-dark);color:var(--white)}
+  .btn-primary:hover{background:#74563f}
+  .btn-light{background:var(--sand);color:var(--green)}
+  .btn-light:hover{background:var(--white)}
+  .btn svg{width:20px;height:20px}
   .btn-outline{border-color:currentColor}
   .btn-outline:hover{background:rgba(255,255,255,.12)}
 
@@ -60,15 +63,15 @@
   /* Hero */
   .hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;color:var(--white);padding:120px 0 80px;
     background:
-      radial-gradient(circle at 15% 20%,rgba(200,130,110,.55),transparent 45%),
-      radial-gradient(circle at 85% 80%,rgba(200,130,110,.35),transparent 40%),
-      linear-gradient(160deg,#243b31 0%,#2f4a3e 50%,#3d5a4b 100%);position:relative;overflow:hidden}
+      radial-gradient(circle at 15% 20%,rgba(196,166,140,.40),transparent 45%),
+      radial-gradient(circle at 85% 80%,rgba(196,166,140,.25),transparent 40%),
+      linear-gradient(160deg,#1c1613 0%,#2e2420 50%,#3d3029 100%);position:relative;overflow:hidden}
   .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
   .hero::before{width:520px;height:520px;top:-160px;right:-160px}
   .hero::after{width:380px;height:380px;bottom:-140px;left:-120px}
   .hero .eyebrow{color:var(--sand)}
   .hero h1{font-size:clamp(3rem,10vw,6.2rem);margin:.6rem 0 .4rem}
-  .hero h1 em{color:#f0c3b3}
+  .hero h1 em{color:#e3cbb5}
   .hero p{max-width:560px;margin:0 auto 2.2rem;font-size:1.08rem;opacity:.9}
   .hero .actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
   .hero .addr{margin-top:2.4rem;font-size:.9rem;opacity:.85}
@@ -76,7 +79,7 @@
   /* Sobre */
   .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
   .about-art{aspect-ratio:4/5;border-radius:220px 220px var(--radius) var(--radius);
-    background:linear-gradient(170deg,var(--rose) 0%,#e3b3a2 55%,var(--sand) 100%);position:relative;box-shadow:var(--shadow);display:grid;place-items:center}
+    background:linear-gradient(170deg,var(--rose) 0%,#d6bfa9 55%,var(--sand) 100%);position:relative;box-shadow:var(--shadow);display:grid;place-items:center}
   .about-art .word{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(3rem,7vw,5rem);color:var(--white);text-align:center;line-height:1}
   .about-art .word small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;margin-top:.8rem;opacity:.9}
   .about p+p{margin-top:1rem}
@@ -104,13 +107,15 @@
 
   /* Depoimentos */
   .testimonials{background:var(--green);color:var(--white)}
-  .testimonials .eyebrow{color:#f0c3b3}
-  .testimonials .lead{color:rgba(255,255,255,.8)}
+  .testimonials .eyebrow{color:#e3cbb5}
+  .testimonials .lead{color:rgba(255,255,255,.8);margin:0 auto 2rem}
+  .ig-cta{text-align:center}
+  .monogram{font-family:"Great Vibes",cursive;font-size:clamp(7rem,16vw,11rem);line-height:.9;display:block}
   .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:2.4rem}
   .quote{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:28px}
   .quote p{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-style:italic}
   .quote span{display:block;margin-top:1rem;font-size:.85rem;opacity:.8}
-  .stars{color:#f0c3b3;letter-spacing:3px;margin-bottom:.6rem}
+  .stars{color:#e3cbb5;letter-spacing:3px;margin-bottom:.6rem}
 
   /* Contato */
   .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;margin-top:2.4rem;align-items:stretch}
@@ -123,7 +128,7 @@
   .map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:380px;background:var(--sand)}
   .map iframe{width:100%;height:100%;min-height:380px;border:0}
 
-  footer{background:#1f3029;color:rgba(255,255,255,.75);padding:44px 0;text-align:center;font-size:.9rem}
+  footer{background:#1c1613;color:rgba(255,255,255,.75);padding:44px 0;text-align:center;font-size:.9rem}
   footer .logo{justify-content:center;margin-bottom:.6rem}
 
   /* WhatsApp flutuante */
@@ -158,7 +163,7 @@
     <ul class="menu">
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#depoimentos">Feedbacks</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
   </nav>
@@ -167,21 +172,21 @@
 <main>
   <section class="hero" id="inicio">
     <div class="container">
-      <div class="eyebrow">Salão de beleza · Ilhéus, Bahia</div>
+      <div class="eyebrow">Estética e beleza · Ilhéus · Salvador</div>
       <h1>Espaço <em>Horrana</em></h1>
-      <p>Especialistas em loiro, mega hair e tratamentos capilares, com manicure e nail design. Tudo para você se sentir linda.</p>
+      <p>Referência em alongamento capilar e especialista em loiros. Progressiva, botox, selagem, manicure e nail design: tudo para você se sentir linda.</p>
       <div class="actions">
         <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
         <a class="btn btn-outline" href="#servicos">Ver serviços</a>
       </div>
-      <div class="addr">📍 Rua Nery, 67 – Ilhéus, BA</div>
+      <div class="addr">📍 Rua Ana Nery, 67, Centro – Ilhéus, BA</div>
     </div>
   </section>
 
   <section id="sobre">
     <div class="container about">
       <div class="about-art reveal" aria-hidden="true">
-        <div class="word">Horrana<small>beleza &amp; cuidado</small></div>
+        <div class="word"><span class="monogram">H</span>Horrana<small>estética &amp; beleza</small></div>
       </div>
       <div class="reveal">
         <div class="eyebrow">Sobre nós</div>
@@ -213,8 +218,8 @@
         </article>
         <article class="card reveal">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 3c0 6 2 9 2 18M12 3c0 6 0 9 0 18M17 3c0 6-2 9-2 18"/></svg></div>
-          <h3>Mega Hair</h3>
-          <p>Mais comprimento e volume com acabamento natural.</p>
+          <h3>Alongamento Capilar</h3>
+          <p>Nossa referência: mais comprimento e volume com acabamento natural.</p>
           <ul><li>Aplicação de mega hair</li><li>Manutenção</li><li>Remoção</li></ul>
         </article>
         <article class="card reveal">
@@ -236,7 +241,7 @@
   <section>
     <div class="container">
       <div class="reveal">
-        <div class="eyebrow">Por que o Horrana</div>
+        <div class="eyebrow">Por que o Espaço Horrana</div>
         <h2 class="section-title">Um cuidado que você sente</h2>
       </div>
       <div class="why">
@@ -249,17 +254,11 @@
   </section>
 
   <section class="testimonials" id="depoimentos">
-    <div class="container">
-      <div class="reveal">
-        <div class="eyebrow">Depoimentos</div>
-        <h2 class="section-title">Quem conhece, recomenda</h2>
-        <p class="lead">Substitua estes textos por avaliações reais das suas clientes.</p>
-      </div>
-      <div class="quotes">
-        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Ambiente lindo e atendimento maravilhoso. Me senti em casa!”</p><span>— Nome da cliente</span></div>
-        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Saí apaixonada pelo resultado. Já virei cliente fiel.”</p><span>— Nome da cliente</span></div>
-        <div class="quote reveal"><div class="stars">★★★★★</div><p>“Cuidado em cada detalhe. Recomendo de olhos fechados.”</p><span>— Nome da cliente</span></div>
-      </div>
+    <div class="container ig-cta reveal">
+      <div class="eyebrow">Feedbacks</div>
+      <h2 class="section-title">Veja os resultados no Instagram</h2>
+      <p class="lead">Loiros, alongamentos, unhas e noivas: acompanhe nossos trabalhos e os feedbacks das clientes no <b>@espacohorrana</b>.</p>
+      <a class="btn btn-light" href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg> Seguir @espacohorrana</a>
     </div>
   </section>
 
@@ -267,14 +266,14 @@
     <div class="container">
       <div class="reveal">
         <div class="eyebrow">Visite-nos</div>
-        <h2 class="section-title">Venha para o Horrana</h2>
+        <h2 class="section-title">Venha para o Espaço Horrana</h2>
         <p class="lead">Estamos esperando por você em Ilhéus. Agende seu horário e venha se sentir em casa.</p>
       </div>
       <div class="contact-grid">
         <div class="info reveal">
           <div class="info-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-            <div><b>Endereço</b>Rua Nery, 67<br>Ilhéus – Bahia</div>
+            <div><b>Endereço</b>Rua Ana Nery, 67 – Centro<br>Ilhéus – Bahia</div>
           </div>
           <div class="info-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -284,12 +283,16 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
             <div><b>WhatsApp</b><span id="phone"></span></div>
           </div>
+          <div class="info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+            <div><b>Instagram</b><a href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener">@espacohorrana</a></div>
+          </div>
           <a class="btn btn-primary js-whatsapp" href="#" target="_blank" rel="noopener">Agendar agora</a>
-          <a class="btn btn-outline" style="color:var(--green)" href="https://www.google.com/maps/search/?api=1&query=Rua+Nery,+67,+Ilh%C3%A9us,+BA" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-outline" style="color:var(--green)" href="https://www.google.com/maps/search/?api=1&query=Rua+Ana+Nery,+67,+Centro,+Ilh%C3%A9us,+BA" target="_blank" rel="noopener">Como chegar</a>
         </div>
         <div class="map reveal">
-          <iframe title="Mapa: Rua Nery, 67 – Ilhéus, BA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=Rua+Nery,+67,+Ilh%C3%A9us,+BA&output=embed"></iframe>
+          <iframe title="Mapa: Rua Ana Nery, 67, Centro – Ilhéus, BA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua+Ana+Nery,+67,+Centro,+Ilh%C3%A9us,+BA&output=embed"></iframe>
         </div>
       </div>
     </div>
@@ -299,7 +302,8 @@
 <footer>
   <div class="container">
     <a href="#inicio" class="logo">Espaço <span>Horrana</span></a>
-    <p>Rua Nery, 67 – Ilhéus, BA</p>
+    <p>Rua Ana Nery, 67, Centro – Ilhéus, BA</p>
+    <p><a href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener">@espacohorrana</a> · <a class="js-whatsapp" href="#" target="_blank" rel="noopener">(73) 99802-0077</a></p>
     <p style="margin-top:.6rem;opacity:.6">© <span id="year"></span> Espaço Horrana. Todos os direitos reservados.</p>
   </div>
 </footer>
@@ -311,8 +315,8 @@
 <script>
   /* ====== EDITE AQUI os dados do salão ====== */
   const SALAO = {
-    whatsapp: "5573900000000",              // DDI + DDD + número, só dígitos (ex.: 5573991234567)
-    telefoneExibido: "(73) 9 0000-0000",
+    whatsapp: "5573998020077",              // DDI + DDD + número, só dígitos (ex.: 5573991234567)
+    telefoneExibido: "(73) 99802-0077",
     horario: "Terça a sábado, 9h às 19h",   // ajuste conforme o funcionamento real
     mensagem: "Olá! Vim pelo site e gostaria de agendar um horário no Espaço Horrana."
   };
