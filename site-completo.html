@@ -85,9 +85,12 @@
   .about-art .word{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(3rem,7vw,5rem);color:var(--white);text-align:center;line-height:1}
   .about-art .word small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;margin-top:.8rem;opacity:.9}
   .about p+p{margin-top:1rem}
-  .values{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
-  .values div{font-family:"Cormorant Garamond",serif;font-size:1.25rem;color:var(--green)}
-  .values div b{display:block;font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-dark)}
+  .values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 2rem;margin-top:2rem;padding-top:1.8rem;border-top:1px solid #e6d9cc}
+  @media (max-width:420px){.values{grid-template-columns:1fr}}
+  .family{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:var(--rose-dark);margin-top:1.2rem;line-height:1.3}
+  .lead b{color:var(--green)}
+  .values div{font-family:"Cormorant Garamond",serif;font-size:1.2rem;line-height:1.35;color:var(--green)}
+  .values div b{display:block;font-family:Inter,sans-serif;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-dark);margin-bottom:.3rem}
 
   /* Serviços */
   .services{background:var(--sand)}
@@ -219,12 +222,17 @@
       </div>
       <div class="reveal">
         <div class="eyebrow">Sobre nós</div>
-        <h2 class="section-title">Mais que beleza, uma experiência de transformação e autoestima.</h2>
-        <p class="lead">Referência em alongamento capilar, especialistas em loiros, técnicas de iluminação e transformações capilares. Oferecemos tratamentos de alta performance, alinhamento dos fios e serviços de nail design, unindo técnica, excelência e cuidado personalizado.</p>
+        <h2 class="section-title">Mais que um espaço de beleza, uma família.</h2>
+        <p class="lead">Horrana carrega um significado muito especial para nós: <b>família</b>. Um nome que traduz a nossa essência, os nossos valores e o propósito que nos une.</p>
+        <p class="lead">O Espaço Horrana nasceu do desejo de transformar vidas através da beleza, proporcionando uma experiência que vai além da estética. Aqui, cada cliente é única, cada história importa e cada transformação tem um significado.</p>
+        <p class="lead">Unimos conhecimento técnico, inovação, produtos de alta performance e atendimento personalizado, respeitando a individualidade de cada cliente.</p>
+        <p class="lead">Acreditamos que a verdadeira beleza está em se sentir confiante, valorizada e acolhida.</p>
+        <p class="family">Somos mais que uma equipe. Somos a Família Horrana.</p>
         <div class="values">
-          <div><b>Técnica</b>Iluminação e transformação</div>
-          <div><b>Excelência</b>Tratamentos de alta performance</div>
-          <div><b>Cuidado</b>Atendimento personalizado</div>
+          <div><b>Acolhimento</b>O carinho de quem cuida como família.</div>
+          <div><b>Excelência</b>Conhecimento, técnica e compromisso com cada resultado.</div>
+          <div><b>Exclusividade</b>Um cuidado personalizado para cada beleza.</div>
+          <div><b>Propósito</b>Transformar a beleza e fortalecer a autoestima.</div>
         </div>
       </div>
     </div>
