@@ -80,7 +80,7 @@
   /* Sobre */
   .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
   .about-art{aspect-ratio:4/5;border-radius:220px 220px var(--radius) var(--radius);
-    background:linear-gradient(170deg,var(--rose) 0%,#d6bfa9 55%,var(--sand) 100%);position:relative;box-shadow:var(--shadow);display:grid;place-items:center}
+    background:radial-gradient(circle at 50% 30%,#4a3a31 0%,#2e2420 60%,#1c1613 100%);position:relative;box-shadow:var(--shadow);display:grid;place-items:center}
   .about-art .word{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(3rem,7vw,5rem);color:var(--white);text-align:center;line-height:1}
   .about-art .word small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;margin-top:.8rem;opacity:.9}
   .about p+p{margin-top:1rem}
@@ -111,8 +111,14 @@
   .testimonials .eyebrow{color:#e3cbb5}
   .testimonials .lead{color:rgba(255,255,255,.8);margin:0 auto 2rem}
   .ig-cta{text-align:center}
-  .about-logo{width:min(62%,240px);height:auto;margin:0 auto 1.4rem;border-radius:50%;box-shadow:0 14px 34px rgba(40,25,15,.28)}
-  .logo img{width:40px;height:40px;border-radius:50%}
+  .about-logo{width:82%;height:auto;margin:0 auto}
+  .logo img{height:56px;width:auto}
+  .logo .logo-dark{display:none}
+  header.scrolled .logo .logo-light,header.menu-open .logo .logo-light{display:none}
+  header.scrolled .logo .logo-dark,header.menu-open .logo .logo-dark{display:block}
+  .hero-logo{margin:1.2rem auto 1.4rem}
+  .hero-logo img{width:min(560px,88%);height:auto;margin:0 auto}
+  footer .logo img{height:64px}
   .price{margin-top:1rem;padding:.55rem .9rem;border-radius:12px;background:var(--cream);color:var(--green);font-size:.88rem}
   .price b{font-size:1.05rem;color:var(--rose-dark);white-space:nowrap}
   .hours{list-style:none;margin-top:.2rem}
@@ -177,7 +183,7 @@
 
 <header id="top">
   <nav class="nav container">
-    <a href="#inicio" class="logo"><img src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo.png" alt="" width="40" height="40">Espaço <span>Horrana</span></a>
+    <a href="#inicio" class="logo" aria-label="Espaço Horrana – início"><img class="logo-light" src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo-claro.png" alt="Espaço Horrana" width="767" height="323"><img class="logo-dark" src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo-escuro.png" alt="" width="767" height="323"></a>
     <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="menu">
       <li><a href="#sobre">Sobre</a></li>
@@ -193,8 +199,8 @@
 <main>
   <section class="hero" id="inicio">
     <div class="container">
-      <div class="eyebrow">Estética e beleza · Ilhéus, Bahia</div>
-      <h1>Espaço <em>Horrana</em></h1>
+      <div class="eyebrow">Ilhéus · Bahia</div>
+      <h1 class="hero-logo"><img src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo-claro.png" alt="Espaço Horrana – Estética e Beleza" width="767" height="323"></h1>
       <p>Referência em alongamento capilar e especialista em loiros. Progressiva, botox, selagem, manicure e nail design: tudo para você se sentir linda.</p>
       <div class="actions">
         <a class="btn btn-primary js-whatsapp" href="https://wa.me/5573998020077?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Espa%C3%A7o%20Horrana." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
@@ -207,7 +213,7 @@
   <section id="sobre">
     <div class="container about">
       <div class="about-art reveal" aria-hidden="true">
-        <div class="word"><img class="about-logo" src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo.png" alt="Logo do Espaço Horrana" width="360" height="360">Horrana<small>estética &amp; beleza</small></div>
+        <img class="about-logo" src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo-claro.png" alt="" width="767" height="323">
       </div>
       <div class="reveal">
         <div class="eyebrow">Sobre nós</div>
@@ -360,7 +366,7 @@
 
 <footer>
   <div class="container">
-    <a href="#inicio" class="logo"><img src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo.png" alt="" width="40" height="40">Espaço <span>Horrana</span></a>
+    <a href="#inicio" class="logo" aria-label="Espaço Horrana – início"><img src="https://raw.githubusercontent.com/juliosantosalmeida61-cpu/mapa-dos-gamers.-/claude/espaco-ohana-website-xqsbua/img/logo-claro.png" alt="Espaço Horrana" width="767" height="323"></a>
     <p>Rua Ana Nery, 67, Centro – Ilhéus, BA</p>
     <p><a href="https://www.instagram.com/espacohorrana/" target="_blank" rel="noopener">@espacohorrana</a> · <a class="js-whatsapp" href="https://wa.me/5573998020077?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Espa%C3%A7o%20Horrana." target="_blank" rel="noopener">(73) 99802-0077</a></p>
     <p style="margin-top:.6rem;opacity:.6">© <span id="year"></span> Espaço Horrana. Todos os direitos reservados.</p>
